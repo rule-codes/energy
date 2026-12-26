@@ -1,4 +1,4 @@
-@frozen public enum Energy {}
+public enum Energy {}
 
 extension Energy: Quantity.Kind {
     public static var dimension: Quantity.Dimension { Quantity.Dimension(length: 2, mass: 1, time: -2) }
